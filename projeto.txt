@@ -2,3 +2,8 @@
 Projeto de Controle de Versões
 Responsável:miqueias jhonny lima de oliveira 
 Curso: Programador FullStack
+No arquivo projeto.txt, adicione:
+Cronograma:
+- Levantamento de requisitos
+- Desenvolvimento
+- Testesis
